@@ -1,4 +1,11 @@
 # Welcome to the dotfiles wiki!
+"  _  Validation  _            "
+" | |/ _   _ _ __(_)_   ___  __"
+" | ' / | | | '__| | | | \ \/ /"
+" | . \ |_| | |  | | |_| |>  < "
+" |_|\_\__, |_|  |_|\__,_/_/\_\\"
+"      |___/  by Jesús Alexander"
+"             [ Debian Stable ] "
 
 # 🏛️ Kyriux | Jesús Alexander Martínez Martínez
 > **"Artesano de la luz y la lógica a través del código."**
