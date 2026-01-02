@@ -100,6 +100,22 @@ DesktopNames=GNOME
 X-GDM-SessionRegisters=true
 ```
 
+## Desactivar Wayland
+
+Edita el siguiente archivo
+
+~~~ bash
+sudo nano /etc/gdm3/daemon.conf
+~~~
+
+Descomentar la siguiente linea 
+
+~~~ 
+[daemon]
+# Uncomment the line below to force the login screen to use Xorg
+WaylandEnable=false
+~~~
+
 #### Uso típico
 Permite usar entornos de escritorio o gestores de ventanas para tener una interfaz gráfica.
 
