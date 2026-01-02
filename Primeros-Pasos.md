@@ -103,16 +103,6 @@ X-GDM-SessionRegisters=true
 #### Uso típico
 Permite usar entornos de escritorio o gestores de ventanas para tener una interfaz gráfica.
 
-## 🛠️ Fase 3: Tooling de Desarrollo (Kyriux Stack)
-
-Configuración de las herramientas esenciales para mi flujo de trabajo diario:
-
-```bash
-# Herramientas de compilación y editores
-apt install build-essential neovim bash-completion fonts-inter-ui
-
-```
-
 ## 🚀 Optimizaciones Finales
 
 * **Monitorización:** `apt install htop fastfetch`.
