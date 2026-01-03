@@ -124,3 +124,6 @@ kyriux@debian:~$ sudo virsh net-list --all
 kyriux@debian:~$ 
 
 ~~~
+
+<img width="1365" height="336" alt="imagen" src="https://github.com/user-attachments/assets/5512b33b-ac5e-475b-8f85-e39eab904c2a" />
+
