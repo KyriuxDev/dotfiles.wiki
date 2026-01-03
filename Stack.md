@@ -20,6 +20,52 @@ sudo usermod -aG libvirt $USER
 sudo usermod -aG kvm $USER
 sudo reboot
 groups
+kyriux@debian:~$ groups
+kyriux cdrom floppy sudo audio dip video plugdev users netdev bluetooth libvirt kvm
+kyriux@debian:~$ sudo systemctl status libvirt
+[sudo] contraseña para kyriux: 
+Unit libvirt.service could not be found.
+kyriux@debian:~$ sudo systemctl status libvirtd
+○ libvirtd.service - libvirt legacy monolithic daemon
+     Loaded: loaded (/usr/lib/systemd/system/libvirtd.service; enabled; preset:>
+     Active: inactive (dead) since Sat 2026-01-03 14:16:09 CST; 28s ago
+   Duration: 2min 55ms
+ Invocation: bbd9312f818f4dc9a5f6083806d43bb7
+TriggeredBy: ● libvirtd-ro.socket
+             ● libvirtd.socket
+             ● libvirtd-admin.socket
+       Docs: man:libvirtd(8)
+             https://libvirt.org/
+    Process: 944 ExecStart=/usr/sbin/libvirtd $LIBVIRTD_ARGS (code=exited, stat>
+   Main PID: 944 (code=exited, status=0/SUCCESS)
+   Mem peak: 19.7M
+        CPU: 193ms
+
+ene 03 14:14:09 debian systemd[1]: Starting libvirtd.service - libvirt legacy m>
+ene 03 14:14:09 debian systemd[1]: Started libvirtd.service - libvirt legacy mo>
+ene 03 14:16:09 debian systemd[1]: libvirtd.service: Deactivated successfully.
+kyriux@debian:~$ sudo systemctl start libvirtd
+kyriux@debian:~$ sudo systemctl status libvirtd
+● libvirtd.service - libvirt legacy monolithic daemon
+     Loaded: loaded (/usr/lib/systemd/system/libvirtd.service; enabled; preset:>
+     Active: active (running) since Sat 2026-01-03 14:17:03 CST; 2s ago
+ Invocation: 0d7ef8d856c7470b8d06edd8fb1200f7
+TriggeredBy: ● libvirtd-ro.socket
+             ● libvirtd.socket
+             ● libvirtd-admin.socket
+       Docs: man:libvirtd(8)
+             https://libvirt.org/
+   Main PID: 3070 (libvirtd)
+      Tasks: 21 (limit: 32768)
+     Memory: 6.6M (peak: 9M)
+        CPU: 199ms
+     CGroup: /system.slice/libvirtd.service
+             └─3070 /usr/sbin/libvirtd --timeout 120
+
+ene 03 14:17:03 debian systemd[1]: Starting libvirtd.service - libvirt legacy m>
+ene 03 14:17:03 debian systemd[1]: Started libvirtd.service - libvirt legacy mo>
+lines 1-18/18 (END)
+
 ```
 
 
