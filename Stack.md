@@ -68,4 +68,30 @@ lines 1-18/18 (END)
 
 ```
 
+## Webmin
+~~~
+kyriux@debian:~$ curl -o webmin-setup-repo.sh https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repo.sh
+sudo sh webmin-setup-repo.sh
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 19737  100 19737    0     0  95211      0 --:--:-- --:--:-- --:--:-- 94889
+Setup Webmin stable repository? (y/N) y
+  Downloading Webmin Developers key ..
+  .. done
+  Installing Webmin Developers key ..
+  .. done
+  Setting up Webmin stable repository ..
+  .. done
+  Cleaning repository metadata ..
+  .. done
+  Downloading repository metadata ..
+  .. done
+Webmin and Usermin can be installed with:
+  apt-get install --install-recommends webmin usermin
+kyriux@debian:~$ 
+kyriux@debian:~$ sudo apt-get install webmin --install-recommends
+~~~
 
+Access
+
+After successful Webmin installation, you can access its interface by entering https://<Your-Server-IP>:10000 in your browser. Check that your firewall configuration allows access through port 10000.
