@@ -8,3 +8,13 @@ Configuración de las herramientas esenciales para mi flujo de trabajo diario:
 apt install build-essential neovim bash-completion fonts-inter-ui
 
 ```
+
+
+## Qemu
+
+``` bash
+sudo apt update && sudo apt upgrade
+egrep -c '(vmx|svm)' /proc/cpuinfo
+sudo apt install -y qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virt-manager
+```
+
