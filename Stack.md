@@ -95,3 +95,32 @@ kyriux@debian:~$ sudo apt-get install webmin --install-recommends
 Access
 
 After successful Webmin installation, you can access its interface by entering https://<Your-Server-IP>:10000 in your browser. Check that your firewall configuration allows access through port 10000.
+
+## VirtualManager
+
+~~~
+kyriux@debian:~$ sudo virsh net-list --all
+[sudo] contraseña para kyriux: 
+ Nombre    Estado     Inicio automático   Persistente
+-------------------------------------------------------
+ default   inactivo   no                  si
+
+kyriux@debian:~$ sudo virsh net-start default
+La red default se ha iniciado
+
+kyriux@debian:~$ sudo virsh net-list --all
+ Nombre    Estado   Inicio automático   Persistente
+-----------------------------------------------------
+ default   activo   no                  si
+
+kyriux@debian:~$ sudo virsh net-autostart default
+La red default ha sido marcada para iniciarse automáticamente
+
+kyriux@debian:~$ sudo virsh net-list --all
+ Nombre    Estado   Inicio automático   Persistente
+-----------------------------------------------------
+ default   activo   si                  si
+
+kyriux@debian:~$ 
+
+~~~
