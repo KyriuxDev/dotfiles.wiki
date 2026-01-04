@@ -127,3 +127,15 @@ kyriux@debian:~$
 
 <img width="1365" height="336" alt="imagen" src="https://github.com/user-attachments/assets/5512b33b-ac5e-475b-8f85-e39eab904c2a" />
 
+## Samba
+<img width="1080" height="433" alt="imagen" src="https://github.com/user-attachments/assets/92b30214-5143-453e-a2f6-f2941d0020c5" />
+
+<img width="1080" height="433" alt="imagen" src="https://github.com/user-attachments/assets/4b5eb3a4-f6af-4a73-8748-547a309578e0" />
+
+<img width="1080" height="433" alt="imagen" src="https://github.com/user-attachments/assets/c55a66ad-c2d1-45fe-94b7-53895db73370" />
+
+Set-SmbClientConfiguration -EnableInsecureGuestLogons $true -Force
+
+Set-SmbClientConfiguration -RequireSecuritySignature $false -Force
+
+Set-SmbServerConfiguration -RequireSecuritySignature $false -Force 
